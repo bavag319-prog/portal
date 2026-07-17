@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Air University Student Portal</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="top-header">
+            <div class="logo-area">
+                <img src="logo.png" alt="AU Logo" class="top-header-logo">
+                <span class="logo-text">Student Portal</span>
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <div class="user-menu">
+                <i class="fa-solid fa-user-circle user-avatar"></i>
+                <span class="user-welcome">Welcome <i class="fa-solid fa-caret-down"></i></span>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <!-- Sidebar -->
+            <aside class="sidebar" id="sidebar">
+                <ul class="nav-links">
+                    <li class="nav-item active" data-target="dashboard">
+                        <a href="#"><i class="fa-solid fa-border-all"></i> Dashboard</a>
+                    </li>
+                    <li class="nav-item" data-target="rollno">
+                        <a href="#"><i class="fa-solid fa-cloud-arrow-down"></i> Roll No Slip</a>
+                    </li>
+                    <li class="nav-item" data-target="registeredcourses">
+                        <a href="#"><i class="fa-solid fa-book-open"></i> Registered Courses</a>
+                    </li>
+                    <li class="nav-item" data-target="timetable">
+                        <a href="#"><i class="fa-regular fa-calendar-days"></i> Timetable</a>
+                    </li>
+                    <li class="nav-item" data-target="attendancereport">
+                        <a href="#"><i class="fa-solid fa-clipboard-user"></i> Attendance Report</a>
+                    </li>
+                    <li class="nav-item" data-target="gradereport">
+                        <a href="#"><i class="fa-solid fa-award"></i> Grade Report</a>
+                    </li>
+                    <li class="nav-item" data-target="midtermresult">
+                        <a href="#"><i class="fa-solid fa-chart-line"></i> MidTerm Result</a>
+                    </li>
+                    <li class="nav-item" data-target="marksreport">
+                        <a href="#"><i class="fa-solid fa-calculator"></i> Marks Report</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://portals.aumc.edu.pk/aufp/Auth/Login" target="_blank"><i class="fa-solid fa-globe"></i> AU Facilitation Portal</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://portals.aumc.edu.pk/student/Fee/Index" target="_blank"><i class="fa-solid fa-list-check"></i> Fee System</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://portals.aumc.edu.pk/QECMULTAN/" target="_blank"><i class="fa-solid fa-comments"></i> QEC Feedback</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://portals.aumc.edu.pk/hostelfeesystem/" target="_blank"><i class="fa-solid fa-bed"></i> Hostel FeeSystem</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="https://www.digitallibrary.edu.pk/" target="_blank"><i class="fa-solid fa-book"></i> Library</a>
+                    </li>
+                </ul>
+            </aside>
+
+            <!-- Main Content -->
+            <main class="content-area">
+                
+                <!-- Dashboard Section -->
+                <section id="dashboard" class="page-section active-section">
+                    
+                    <!-- Profile Section -->
+                    <div class="profile-row">
+                        <div class="profile-card">
+                            <div class="profile-card-header">Profile</div>
+                            <div class="profile-card-body">
+                                <div class="dashboard-photo-wrap">
+                                    <div class="dashboard-photo-inner">
+                                        <img src="student_photo.png" alt="Student Photo" class="student-photo-zoomed">
+                                    </div>
+                                </div>
+                                <table class="profile-table">
+                                    <tr>
+                                        <th>Name</th>
+                                        <td>Muhammad Zain Tariq</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Class</th>
+                                        <td>BSSE-F-23-A-118</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Registration ID</th>
+                                        <td>233702</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Program</th>
+                                        <td>Bachelor of Science in Software Engineering</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Department</th>
+                                        <td>Computer Science</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Registration Date:</th>
+                                        <td>10/3/2023 9:55:47 AM</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <div class="tabs">
+                                <button class="tab-btn active" data-target="personal-info">Personal Info</button>
+                                <button class="tab-btn" data-target="other-info">Other</button>
+                            </div>
+                            <div class="tab-content active-tab" id="personal-info">
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Name</th>
+                                        <td>Muhammad Zain Tariq</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Father's Name</th>
+                                        <td>Muhammad Tariq Javed</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Date of Birth</th>
+                                        <td>26-03-2005</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Gender</th>
+                                        <td>Male</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Marital Status</th>
+                                        <td>Preferred Not to Say!</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Religion</th>
+                                        <td>ISLAM</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Nationality</th>
+                                        <td>Pakistan</td>
+                                    </tr>
+                                    <tr>
+                                        <th>CNIC #</th>
+                                        <td>3620158421305</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Mobile No.</th>
+                                        <td>92 340-4858807</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="tab-content" id="other-info" style="display: none;">
+                                <table class="info-table">
+                                    <tr>
+                                        <th>Father's<br>Occupation</th>
+                                        <td>Private</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Email Address</th>
+                                        <td>233702@students.au.edu.pk</td>
+                                    </tr>
+                                    <tr>
+                                        <th>Home Address</th>
+                                        <td>CHAK NO 319 W/B ,THESIL DUNYAPUR</td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Charts Container -->
+                    <div class="charts-row">
+                        <div class="chart-card">
+                            <h3 class="chart-title badge-title"><span>CGPA Graphical Representation</span></h3>
+                            <div id="cgpaChart" class="chart-container"></div>
+                        </div>
+                        <div class="chart-card">
+                            <h3 class="chart-title badge-title"><span>Registered Courses Credit Hours</span></h3>
+                            <div class="chart-subtitle">Total Credit Hours: <strong>18</strong></div>
+                            <div id="creditHoursChart" class="chart-container"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="charts-row full-width">
+                        <div class="chart-card">
+                            <h3 class="chart-title badge-title"><span>Short Attendance (&lt; 75%)</span></h3>
+                            <div id="attendanceChart" class="chart-container">
+                                <div class="no-attendance-msg">No short Attendance!</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+
+                <!-- Roll No Slip Section -->
+                <section id="rollno" class="page-section">
+                    <div class="rollno-container">
+                        <div class="rollno-header">
+                            <div class="au-logo">
+                                <img src="logo.png" alt="AU Logo" class="rollno-logo-img">
+                            </div>
+                            <div class="rollno-title">
+                                <h2>AIR UNIVERSITY MULTAN CAMPUS</h2>
+                                <h3>ROLLNO SLIP</h3>
+                            </div>
+                        </div>
+                        
+                        <div class="rollno-student-info">
+                            <div class="student-photo-container">
+                                <div class="slip-photo-inner">
+                                    <img src="student_photo.png" alt="Student" class="slip-photo">
+                                </div>
+                            </div>
+                            <div class="student-details">
+                                <p><strong>Reg ID:</strong> 233702</p>
+                                <p><strong>Name:</strong> Muhammad Zain Tariq</p>
+                                <p><strong>Class:</strong> BSSE-F-23-A-118</p>
+                                <p><strong>Session:</strong> SUMMER-2026</p>
+                            </div>
+                        </div>
+
+                        <div class="instructions-box">
+                            <h4>Instructions:</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-caret-right"></i> Student will not be allowed to sit in the exam without Exam Roll No. Slip & AU ID Card.</li>
+                                <li><i class="fa-solid fa-caret-right"></i> Any forgery in this document will amount to use of unfair means in examination.</li>
+                                <li><i class="fa-solid fa-caret-right"></i> Students should report to exam venues 30 minutes before the start of the exam and get seated 15 minutes prior.</li>
+                            </ul>
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="exam-table">
+                                <thead>
+                                    <tr>
+                                        <th>Sr No</th>
+                                        <th>Subject</th>
+                                        <th>Exam Date</th>
+                                        <th>Time</th>
+                                        <th>Location</th>
+                                        <th>Row</th>
+                                        <th>Column</th>
+                                        <th>Attendance</th>
+                                        <th>Status</th>
+                                        <th>Remarks</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>S-26-Software Project Management-73</td>
+                                        <td>15/06/2026</td>
+                                        <td>9:15</td>
+                                        <td>Multan - G112</td>
+                                        <td>7</td>
+                                        <td>A</td>
+                                        <td>93.33</td>
+                                        <td>Eligible</td>
+                                        <td>Eligible</td>
+                                    </tr>
+                                    <tr>
+                                        <td>2</td>
+                                        <td>S-26-Generative AI for Software Engineering Applications-79</td>
+                                        <td>16/06/2026</td>
+                                        <td>9:15</td>
+                                        <td>Multan - B203</td>
+                                        <td>1</td>
+                                        <td>B</td>
+                                        <td>90</td>
+                                        <td>Eligible</td>
+                                        <td>Eligible</td>
+                                    </tr>
+                                    <tr>
+                                        <td>3</td>
+                                        <td>S-26-Technical and Business Writing-67</td>
+                                        <td>17/06/2026</td>
+                                        <td>9:15</td>
+                                        <td>Multan - B204</td>
+                                        <td>1</td>
+                                        <td>A</td>
+                                        <td>88.89</td>
+                                        <td>Eligible</td>
+                                        <td>Eligible</td>
+                                    </tr>
+                                    <tr>
+                                        <td>4</td>
+                                        <td>S-26-Full Stack Programming-75</td>
+                                        <td>19/06/2026</td>
+                                        <td>9:15</td>
+                                        <td>Multan - B105</td>
+                                        <td>1</td>
+                                        <td>E</td>
+                                        <td>96.67</td>
+                                        <td>Eligible</td>
+                                        <td>Eligible</td>
+                                    </tr>
+                                    <tr>
+                                        <td>5</td>
+                                        <td>S-26-Entrepreneurship-68</td>
+                                        <td>20/06/2026</td>
+                                        <td>9:15</td>
+                                        <td>Multan - G106</td>
+                                        <td>1</td>
+                                        <td>D</td>
+                                        <td>82.76</td>
+                                        <td>Eligible</td>
+                                        <td>Eligible</td>
+                                    </tr>
+                                    <tr>
+                                        <td>6</td>
+                                        <td>S-26-Mobile Application Development-77</td>
+                                        <td>22/06/2026</td>
+                                        <td>9:15</td>
+                                        <td>Multan - G112</td>
+                                        <td>4</td>
+                                        <td>B</td>
+                                        <td>93.33</td>
+                                        <td>Eligible</td>
+                                        <td>Eligible</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <button class="print-btn">
+                            <i class="fa-solid fa-print"></i> Print
+                        </button>
+                    </div>
+                </section>
+
+                <!-- Grade Report Section -->
+                <section id="gradereport" class="page-section">
+                    <div class="grade-container">
+                        <div class="grade-header">
+                            <div class="au-logo-large">
+                                <img src="logo.png" alt="Air University Logo" class="au-real-logo">
+                            </div>
+                            <div class="grade-title">
+                                <h2>Air University Multan Campus</h2>
+                                <h3>Grade Report</h3>
+                            </div>
+                        </div>
+
+                        <div class="grade-student-info">
+                            <div class="grade-photo-wrap">
+                                <div class="grade-photo-inner">
+                                    <img src="student_photo.png" alt="Student" class="grade-photo">
+                                </div>
+                            </div>
+                            <div class="grade-student-details">
+                                <p><strong>Reg ID:</strong> 233702</p>
+                                <p><strong>Name:</strong> Muhammad Zain Tariq</p>
+                                <p><strong>CGPA:</strong> 2.65</p>
+                                <p><strong>Session:</strong> SUMMER-2026</p>
+                            </div>
+                        </div>
+
+                        <div class="semesters-grid">
+                            <!-- Semester 1 -->
+                            <div class="semester-card">
+                                <div class="sem-badge">
+                                    <span class="sem-no">Semester - 1</span>
+                                    <span class="sem-name">FALL-2023</span>
+                                </div>
+                                <table class="grade-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Cr.Hrs</th>
+                                            <th>Grade</th>
+                                            <th>GP</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Applications of Information and Communication Technologies</td><td>2</td><td>B</td><td>6</td></tr>
+                                        <tr><td>Applications of Information and Communication Technologies Lab</td><td>1</td><td>B</td><td>3</td></tr>
+                                        <tr><td>Applied Physics</td><td>2</td><td>C+</td><td>4.66</td></tr>
+                                        <tr><td>Applied Physics Lab</td><td>1</td><td>B</td><td>3</td></tr>
+                                        <tr><td>Functional English</td><td>3</td><td>B</td><td>9</td></tr>
+                                        <tr><td>Islamic Studies and Ethics</td><td>2</td><td>B</td><td>6</td></tr>
+                                        <tr><td>Programming Fundamentals</td><td>3</td><td>B</td><td>9</td></tr>
+                                        <tr><td>Programming Fundamentals Lab</td><td>1</td><td>A-</td><td>3.67</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="sgpa-badge">SGPA : 2.96</div>
+                            </div>
+
+                            <!-- Semester 2 -->
+                            <div class="semester-card">
+                                <div class="sem-badge">
+                                    <span class="sem-no">Semester - 2</span>
+                                    <span class="sem-name">SPRING-2024</span>
+                                </div>
+                                <table class="grade-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Cr.Hrs</th>
+                                            <th>Grade</th>
+                                            <th>GP</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Database Systems</td><td>3</td><td>B-</td><td>8.01</td></tr>
+                                        <tr><td>Database Systems Lab</td><td>1</td><td>B-</td><td>2.67</td></tr>
+                                        <tr><td>Digital Logic Design</td><td>2</td><td>C+</td><td>4.66</td></tr>
+                                        <tr><td>Digital Logic Design Lab</td><td>1</td><td>B+</td><td>3.33</td></tr>
+                                        <tr><td>Discrete Structures</td><td>3</td><td>B-</td><td>8.01</td></tr>
+                                        <tr><td>Introduction to Software Engineering</td><td>3</td><td>B</td><td>9</td></tr>
+                                        <tr><td>Object Oriented Programming</td><td>3</td><td>B</td><td>9</td></tr>
+                                        <tr><td>Object Oriented Programming Lab</td><td>1</td><td>C+</td><td>2.33</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="sgpa-badge">SGPA : 2.77</div>
+                            </div>
+                            
+                            <!-- Semester 3 -->
+                            <div class="semester-card">
+                                <div class="sem-badge">
+                                    <span class="sem-no">Semester - 3</span>
+                                    <span class="sem-name">FALL-2024</span>
+                                </div>
+                                <table class="grade-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Cr.Hrs</th>
+                                            <th>Grade</th>
+                                            <th>GP</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Calculus and Analytical Geometry</td><td>3</td><td>C+</td><td>6.99</td></tr>
+                                        <tr><td>Computer Networks</td><td>2</td><td>C-</td><td>3.34</td></tr>
+                                        <tr><td>Computer Networks Lab</td><td>1</td><td>C+</td><td>2.33</td></tr>
+                                        <tr><td>Data Structures</td><td>3</td><td>C+</td><td>6.99</td></tr>
+                                        <tr><td>Data Structures Lab</td><td>1</td><td>B-</td><td>2.67</td></tr>
+                                        <tr><td>Introduction to Artificial Intelligence</td><td>2</td><td>C+</td><td>4.66</td></tr>
+                                        <tr><td>Introduction to Artificial Intelligence Lab</td><td>1</td><td>B+</td><td>3.33</td></tr>
+                                        <tr><td>Probability and Statistics</td><td>3</td><td>B-</td><td>8.01</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="sgpa-badge">SGPA : 2.40</div>
+                            </div>
+
+                            <!-- Semester 4 -->
+                            <div class="semester-card">
+                                <div class="sem-badge">
+                                    <span class="sem-no">Semester - 4</span>
+                                    <span class="sem-name">SPRING-2025</span>
+                                </div>
+                                <table class="grade-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Cr.Hrs</th>
+                                            <th>Grade</th>
+                                            <th>GP</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Computer Organization and Assembly Language</td><td>2</td><td>C+</td><td>4.66</td></tr>
+                                        <tr><td>Computer Organization and Assembly Language Lab</td><td>1</td><td>A-</td><td>3.67</td></tr>
+                                        <tr><td>Human Computer Interaction</td><td>2</td><td>B</td><td>8</td></tr>
+                                        <tr><td>Human Computer Interaction Lab</td><td>1</td><td>B+</td><td>3.33</td></tr>
+                                        <tr><td>Linear Algebra</td><td>3</td><td>B</td><td>8</td></tr>
+                                        <tr><td>Multivariable Calculus</td><td>3</td><td>B</td><td>8</td></tr>
+                                        <tr><td>Quranic Studies</td><td>0</td><td>S</td><td>0</td></tr>
+                                        <tr><td>Sirat Ul Nabi</td><td>0</td><td>S</td><td>0</td></tr>
+                                        <tr><td>Software Design and Architecture</td><td>3</td><td>B</td><td>8</td></tr>
+                                        <tr><td>Software Requirement Engineering</td><td>2</td><td>B</td><td>6</td></tr>
+                                        <tr><td>Software Requirement Engineering Lab</td><td>1</td><td>B+</td><td>3.33</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="sgpa-badge">SGPA : 3.14</div>
+                            </div>
+
+                            <!-- Semester 5 -->
+                            <div class="semester-card">
+                                <div class="sem-badge">
+                                    <span class="sem-no">Semester - 5</span>
+                                    <span class="sem-name">FALL-2025</span>
+                                </div>
+                                <table class="grade-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Cr.Hrs</th>
+                                            <th>Grade</th>
+                                            <th>GP</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Design and Analysis of Algorithms</td><td>3</td><td>C+</td><td>6.99</td></tr>
+                                        <tr><td>Expository Writing</td><td>3</td><td>B-</td><td>8.01</td></tr>
+                                        <tr><td>Operating Systems</td><td>2</td><td>B-</td><td>4.66</td></tr>
+                                        <tr><td>Operating Systems Lab</td><td>1</td><td>B</td><td>4</td></tr>
+                                        <tr><td>Quranic Studies</td><td>0</td><td>S</td><td>0</td></tr>
+                                        <tr><td>Sirat Ul Nabi</td><td>0</td><td>S</td><td>0</td></tr>
+                                        <tr><td>Software Construction and Development</td><td>2</td><td>B-</td><td>4.66</td></tr>
+                                        <tr><td>Software Construction and Development Lab</td><td>1</td><td>B</td><td>4</td></tr>
+                                        <tr><td>Software Quality Engineering</td><td>2</td><td>B-</td><td>5.34</td></tr>
+                                        <tr><td>Software Quality Engineering Lab</td><td>1</td><td>B</td><td>3</td></tr>
+                                        <tr><td>UI/UX Design</td><td>2</td><td>B-</td><td>5.34</td></tr>
+                                        <tr><td>UI/UX Design Lab</td><td>1</td><td>B</td><td>4</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="sgpa-badge">SGPA : 3.2</div>
+                            </div>
+                            
+                            <!-- Semester 6 -->
+                            <div class="semester-card">
+                                <div class="sem-badge">
+                                    <span class="sem-no">Semester - 6</span>
+                                    <span class="sem-name">SUMMER-2025</span>
+                                </div>
+                                <table class="grade-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Cr.Hrs</th>
+                                            <th>Grade</th>
+                                            <th>GP</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Internship</td><td>3</td><td>A</td><td>12</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="sgpa-badge">SGPA : 4</div>
+                            </div>
+                            
+                            <!-- Semester 7 -->
+                            <div class="semester-card">
+                                <div class="sem-badge">
+                                    <span class="sem-no">Semester - 7</span>
+                                    <span class="sem-name">SPRING-2026</span>
+                                </div>
+                                <table class="grade-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Course</th>
+                                            <th>Cr.Hrs</th>
+                                            <th>Grade</th>
+                                            <th>GP</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Entrepreneurship</td><td>2</td><td>C-</td><td>3.34</td></tr>
+                                        <tr><td>Final Year Project-I</td><td>1</td><td>B</td><td>3</td></tr>
+                                        <tr><td>Full Stack Programming</td><td>2</td><td>B-</td><td>5.34</td></tr>
+                                        <tr><td>Full Stack Programming Lab</td><td>1</td><td>B-</td><td>2.67</td></tr>
+                                        <tr><td>Generative AI for Software Engineering Applications</td><td>2</td><td>B+</td><td>4</td></tr>
+                                        <tr><td>Generative AI for Software Engineering Applications Lab</td><td>1</td><td>B-</td><td>2.67</td></tr>
+                                        <tr><td>Mobile Application Development</td><td>2</td><td>B-</td><td>5.34</td></tr>
+                                        <tr><td>Mobile Application Development Lab</td><td>1</td><td>B+</td><td>3.33</td></tr>
+                                        <tr><td>Quranic Studies</td><td>0</td><td>S</td><td>0</td></tr>
+                                        <tr><td>Sirat Ul Nabi</td><td>0</td><td>S</td><td>0</td></tr>
+                                        <tr><td>Software Project Management</td><td>2</td><td>B+</td><td>4.66</td></tr>
+                                        <tr><td>Software Project Management Lab</td><td>1</td><td>B-</td><td>2.67</td></tr>
+                                        <tr><td>Technical and Business Writing</td><td>3</td><td>B-</td><td>8.01</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="sgpa-badge">SGPA : 3.3</div>
+                            </div>
+                        </div>
+
+                        <div class="grade-footer-text">
+                            <strong>Air University Multan Campus Bahawalpur Road, Multan. Tel: 0614508500<br>
+                            Email: abdul.hafeez@aumc.edu.pk</strong><br>
+                            This is a computer generated report from student portal which is not valid for academic evaluation.
+                        </div>
+                        <button class="print-btn" style="margin-top: 20px;">
+                            <i class="fa-solid fa-print"></i> Print
+                        </button>
+                    </div>
+                </section>
+
+                <!-- MidTerm Result Section -->
+                <section id="midtermresult" class="page-section">
+                    <div class="grade-container">
+                        <div class="grade-header">
+                            <div class="au-logo-large">
+                                <img src="logo.png" alt="Air University Logo" class="au-real-logo">
+                            </div>
+                            <div class="grade-title">
+                                <h2>Air University Multan Campus</h2>
+                                <h3>Mid Term Report</h3>
+                            </div>
+                        </div>
+
+                        <div class="grade-student-info">
+                            <div class="grade-photo-wrap">
+                                <div class="grade-photo-inner">
+                                    <img src="student_photo.png" alt="Student" class="grade-photo">
+                                </div>
+                            </div>
+                            <div class="grade-student-details">
+                                <p><strong>Reg ID:</strong> 233702</p>
+                                <p><strong>Name:</strong> Muhammad Zain Tariq</p>
+                                <p><strong>Session:</strong> SUMMER-2026</p>
+                            </div>
+                        </div>
+
+                        <div class="sgpa-badge" style="margin-bottom: 15px;">Mid Term</div>
+
+                        <table class="grade-table">
+                            <thead>
+                                <tr>
+                                    <th>Course</th>
+                                    <th>Grade</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Entrepreneurship</td><td>C+</td></tr>
+                                <tr><td>Full Stack Programming</td><td>B</td></tr>
+                                <tr><td>Generative AI for Software Engineering Applications</td><td>C+</td></tr>
+                                <tr><td>Mobile Application Development</td><td>B</td></tr>
+                                <tr><td>Mobile Application Development Lab</td><td>B+</td></tr>
+                                <tr><td>Software Project Management</td><td>B-</td></tr>
+                                <tr><td>Technical and Business Writing</td><td>B</td></tr>
+                            </tbody>
+                        </table>
+
+                        <div class="grade-footer-text">
+                            <strong>Air University Multan Campus Bahawalpur Road, Multan. Tel: 0614508500<br>
+                            Email: abdul.hafeez@aumc.edu.pk</strong><br>
+                            This is a computer generated report from student portal which is not valid for academic evaluation.
+                        </div>
+                        <div style="text-align: center; margin-top: 20px;">
+                            <button class="print-result-btn" style="background-color: #198754; color: white; border: none; padding: 10px 20px; border-radius: 4px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
+                                <i class="fa-solid fa-print"></i> Print Result
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Marks Report Section -->
+                <section id="marksreport" class="page-section">
+                    <div class="grade-container">
+                        <div class="grade-header">
+                            <div class="au-logo-large">
+                                <img src="logo.png" alt="Air University Logo" class="au-real-logo">
+                            </div>
+                            <div class="grade-title">
+                                <h2>Air University Multan Campus</h2>
+                                <h3>Marks Entry Report</h3>
+                            </div>
+                        </div>
+
+                        <div class="grade-student-info">
+                            <div class="grade-photo-wrap">
+                                <div class="grade-photo-inner">
+                                    <img src="student_photo.png" alt="Student" class="grade-photo">
+                                </div>
+                            </div>
+                            <div class="grade-student-details">
+                                <p><strong>Reg ID:</strong> 233702</p>
+                                <p><strong>Name:</strong> Muhammad Zain Tariq</p>
+                                <p><strong>Class:</strong> BSSE-F-23-A-118</p>
+                                <p><strong>Session:</strong> SUMMER-2026</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 20px; padding-bottom: 20px;">
+                            <h4 style="margin-bottom: 10px; color: #333; font-weight: 700;">Select Course</h4>
+                            <p style="color: #666; margin-bottom: 20px;">No records found.</p>
+
+                            <table class="grade-table" style="text-align: center;">
+                                <thead>
+                                    <tr>
+                                        <th style="text-align: center;">Sr.No</th>
+                                        <th style="text-align: center;">Examination Type</th>
+                                        <th style="text-align: center;">Obtained Marks</th>
+                                        <th style="text-align: center;">Total Marks</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Empty Table as per screenshot -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Attendance Report Section -->
+                <section id="attendancereport" class="page-section">
+                    <div class="grade-container" style="max-width: 100%;">
+                        <div class="grade-header">
+                            <div class="au-logo-large">
+                                <img src="logo.png" alt="Air University Logo" class="au-real-logo">
+                            </div>
+                            <div class="grade-title" style="flex: 1; text-align: center;">
+                                <h2 style="text-transform: uppercase;">Air University Multan Campus</h2>
+                                <h3 style="text-transform: uppercase;">Attendance Report</h3>
+                            </div>
+                        </div>
+
+                        <div class="grade-student-info">
+                            <div class="grade-photo-wrap">
+                                <div class="grade-photo-inner">
+                                    <img src="student_photo.png" alt="Student" class="grade-photo">
+                                </div>
+                            </div>
+                            <div class="grade-student-details">
+                                <p><strong>Reg ID:</strong> 233702</p>
+                                <p><strong>Name:</strong> Muhammad Zain Tariq</p>
+                                <p><strong>Class:</strong> BSSE-F-23-A-118</p>
+                                <p><strong>Session:</strong> SUMMER-2026</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                                <div>
+                                    <select style="padding: 5px; border: 1px solid #ccc; border-radius: 4px;">
+                                        <option>10</option>
+                                    </select> entries per page
+                                </div>
+                                <div>
+                                    <input type="text" placeholder="Search..." style="padding: 5px 10px; border: 1px solid #ccc; border-radius: 4px;">
+                                </div>
+                            </div>
+
+                            <div style="overflow-x: auto;">
+                                <table class="grade-table" style="text-align: center; white-space: nowrap;">
+                                    <thead>
+                                        <tr>
+                                            <th>Sr.NO <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th style="text-align: left;">Subject Name <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>Total <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>Total Hrs <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>ATTS <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>ABS <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>ATT Hrs <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>ABS Hrs <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>Attendance % <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>1</td><td style="text-align: left;">S-26-Entrepreneurship-68</td><td>29</td><td>29</td><td>24</td><td>5</td><td>24</td><td>5</td><td>82.76</td></tr>
+                                        <tr><td>2</td><td style="text-align: left;">S-26-Technical and Business Writing-67</td><td>30</td><td>45</td><td>27</td><td>3</td><td>40</td><td>5</td><td>88.89</td></tr>
+                                        <tr><td>3</td><td style="text-align: left;">S-26-Full Stack Programming-75</td><td>30</td><td>30</td><td>29</td><td>1</td><td>29</td><td>1</td><td>96.67</td></tr>
+                                        <tr><td>4</td><td style="text-align: left;">S-26-Software Project Management Lab-74</td><td>15</td><td>45</td><td>12</td><td>3</td><td>36</td><td>9</td><td>80</td></tr>
+                                        <tr><td>5</td><td style="text-align: left;">S-26-Generative AI for Software Engineering Applications-79</td><td>30</td><td>30</td><td>27</td><td>3</td><td>27</td><td>3</td><td>90</td></tr>
+                                        <tr><td>6</td><td style="text-align: left;">S-26-Generative AI for Software Engineering Applications Lab-80</td><td>15</td><td>45</td><td>14</td><td>1</td><td>42</td><td>3</td><td>93.33</td></tr>
+                                        <tr><td>7</td><td style="text-align: left;">S-26-Mobile Application Development-77</td><td>30</td><td>30</td><td>28</td><td>2</td><td>28</td><td>2</td><td>93.33</td></tr>
+                                        <tr><td>8</td><td style="text-align: left;">S-26-Advisory Class-72</td><td>15</td><td>15</td><td>13</td><td>2</td><td>13</td><td>2</td><td>86.67</td></tr>
+                                        <tr><td>9</td><td style="text-align: left;">S-26-Software Project Management-73</td><td>30</td><td>30</td><td>28</td><td>2</td><td>28</td><td>2</td><td>93.33</td></tr>
+                                        <tr><td>10</td><td style="text-align: left;">S-26-Full Stack Programming Lab-76</td><td>15</td><td>45</td><td>14</td><td>1</td><td>42</td><td>3</td><td>93.33</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; color: var(--text-gray);">
+                                <div>Showing 1 to 10 of 11 entries</div>
+                                <div style="display: flex; gap: 5px;">
+                                    <button style="padding: 5px 10px; border: 1px solid #ccc; background: #e9ecef; border-radius: 4px; cursor: pointer;">1</button>
+                                    <button style="padding: 5px 10px; border: 1px solid #ccc; background: white; border-radius: 4px; cursor: pointer;">2</button>
+                                    <button style="padding: 5px 10px; border: 1px solid #ccc; background: white; border-radius: 4px; cursor: pointer;">›</button>
+                                </div>
+                            </div>
+                            
+                            <div style="margin-top: 20px;">
+                                <button class="print-result-btn" style="background-color: var(--secondary-blue); color: white; border: none; padding: 10px 20px; border-radius: 4px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
+                                    <i class="fa-solid fa-print"></i> Print
+                                </button>
+                            </div>
+
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Timetable Section -->
+                <section id="timetable" class="page-section">
+                    <div class="grade-container" style="max-width: 100%;">
+                        <div class="grade-header">
+                            <div class="au-logo-large">
+                                <img src="logo.png" alt="Air University Logo" class="au-real-logo">
+                            </div>
+                            <div class="grade-title" style="flex: 1; text-align: center;">
+                                <h2 style="text-transform: uppercase;">Air University Multan Campus</h2>
+                                <h3 style="text-transform: uppercase;">Timetable Report</h3>
+                            </div>
+                        </div>
+
+                        <div class="grade-student-info">
+                            <div class="grade-photo-wrap">
+                                <div class="grade-photo-inner">
+                                    <img src="student_photo.png" alt="Student" class="grade-photo">
+                                </div>
+                            </div>
+                            <div class="grade-student-details">
+                                <p><strong>Reg ID:</strong> 233702</p>
+                                <p><strong>Name:</strong> Muhammad Zain Tariq</p>
+                                <p><strong>Class:</strong> BSSE-F-23-A-118</p>
+                                <p><strong>Session:</strong> SUMMER-2026</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <div style="overflow-x: auto;">
+                                <table class="grade-table" style="text-align: center; white-space: nowrap; min-width: 1200px;">
+                                    <thead>
+                                        <tr>
+                                            <th>Sr#</th>
+                                            <th>Subject Name</th>
+                                            <th>Faculty Name</th>
+                                            <th>Monday</th>
+                                            <th>Tuesday</th>
+                                            <th>Wednesday</th>
+                                            <th>Thursday</th>
+                                            <th>Friday</th>
+                                            <th>Saturday</th>
+                                            <th>Sunday</th>
+                                        </tr>
+                                    </thead>
+                                    <style>
+                                        .time-cell {
+                                            background-color: #d1e7dd;
+                                            color: #0f5132;
+                                            font-weight: 600;
+                                        }
+                                        .tt-table td {
+                                            border: 1px solid #dee2e6;
+                                            padding: 12px;
+                                            vertical-align: middle;
+                                        }
+                                    </style>
+                                    <tbody class="tt-table">
+                                        <tr><td>1</td><td>S-26-Advisory Class-72</td><td>Mr. Saad Ur Rehman</td><td></td><td></td><td></td><td></td><td class="time-cell">13:30 - 14:30</td><td></td><td></td></tr>
+                                        <tr><td>2</td><td>S-26-Entrepreneurship-68</td><td>Ms. Fatimah Hanif</td><td class="time-cell">10:00 - 11:00</td><td></td><td class="time-cell">10:00 - 11:00</td><td></td><td></td><td></td><td></td></tr>
+                                        <tr><td>3</td><td>S-26-Final Year Project-I-69</td><td>Mr. Saad Ur Rehman</td><td></td><td></td><td></td><td></td><td class="time-cell">12:00 - 13:00</td><td></td><td></td></tr>
+                                        <tr><td>4</td><td>S-26-Full Stack Programming-75</td><td>Syed Burhan</td><td class="time-cell">11:00 - 12:00</td><td></td><td></td><td class="time-cell">13:30 - 14:30</td><td></td><td></td><td></td></tr>
+                                        <tr><td>5</td><td>S-26-Full Stack Programming Lab-76</td><td>Syed Burhan</td><td></td><td class="time-cell">9:00 - 12:00</td><td></td><td></td><td></td><td></td><td></td></tr>
+                                        <tr><td>6</td><td>S-26-Generative AI for Software Engineering Applications-79</td><td>Mr. Saad Ur Rehman</td><td></td><td class="time-cell">12:00 - 13:00</td><td></td><td></td><td class="time-cell">9:00 - 10:00</td><td></td><td></td></tr>
+                                        <tr><td>7</td><td>S-26-Generative AI for Software Engineering Applications Lab-80</td><td>Mr. Saad Ur Rehman</td><td></td><td></td><td class="time-cell">12:00 - 15:00</td><td></td><td></td><td></td><td></td></tr>
+                                        <tr><td>8</td><td>S-26-Mobile Application Development-77</td><td>Mr. Abdul Qadeer Mudasar</td><td></td><td></td><td class="time-cell">11:00 - 12:00</td><td></td><td class="time-cell">12:00 - 13:00</td><td></td><td></td></tr>
+                                        <tr><td>9</td><td>S-26-Mobile Application Development Lab-78</td><td>Mr. Abdul Qadeer Mudasar</td><td></td><td></td><td></td><td class="time-cell">9:00 - 12:00</td><td></td><td></td><td></td></tr>
+                                        <tr><td>10</td><td>S-26-Software Project Management-73</td><td>Mr. Hafiz Muhammad Anas Ali</td><td></td><td></td><td></td><td class="time-cell">12:00 - 13:00</td><td class="time-cell">11:00 - 12:00</td><td></td><td></td></tr>
+                                        <tr><td>11</td><td>S-26-Software Project Management Lab-74</td><td>Mr. Hafiz Muhammad Anas Ali</td><td class="time-cell">12:00 - 15:00</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+                                        <tr><td>12</td><td>S-26-Technical and Business Writing-67</td><td>Ms. Rabia Ashraf</td><td></td><td></td><td class="time-cell">13:30 - 15:30</td><td class="time-cell">9:00 - 10:00</td><td></td><td></td><td></td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <div style="margin-top: 20px;">
+                                <button class="print-result-btn" style="background-color: var(--secondary-blue); color: white; border: none; padding: 10px 20px; border-radius: 4px; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px;">
+                                    <i class="fa-solid fa-print"></i> Print
+                                </button>
+                            </div>
+
+                    </div>
+                </section>
+
+                <!-- Registered Courses Section -->
+                <section id="registeredcourses" class="page-section">
+                    <div class="grade-container" style="max-width: 100%;">
+                        <div class="grade-header">
+                            <div class="au-logo-large">
+                                <img src="logo.png" alt="Air University Logo" class="au-real-logo">
+                            </div>
+                            <div class="grade-title" style="flex: 1; text-align: center;">
+                                <h2>Air University Multan Campus</h2>
+                                <h3>Course Registration Report</h3>
+                            </div>
+                        </div>
+
+                        <div class="grade-student-info">
+                            <div class="grade-photo-wrap">
+                                <div class="grade-photo-inner">
+                                    <img src="student_photo.png" alt="Student" class="grade-photo">
+                                </div>
+                            </div>
+                            <div class="grade-student-details">
+                                <p><strong>Reg ID:</strong> 233702</p>
+                                <p><strong>Name:</strong> Muhammad Zain Tariq</p>
+                                <p><strong>Class:</strong> BSSE-F-23-A-118</p>
+                                <p><strong>Session:</strong> SUMMER-2026</p>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 20px;">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+                                <div>
+                                    <select style="padding: 5px; border: 1px solid #ccc; border-radius: 4px;">
+                                        <option>10</option>
+                                    </select> entries per page
+                                </div>
+                                <div>
+                                    <input type="text" placeholder="Search..." style="padding: 5px 10px; border: 1px solid #ccc; border-radius: 4px;">
+                                </div>
+                            </div>
+
+                            <div style="overflow-x: auto;">
+                                <table class="grade-table" style="text-align: center; white-space: nowrap;">
+                                    <thead>
+                                        <tr>
+                                            <th>Sr No <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>Course Code <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th style="text-align: center;">Course Title <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>Credit Hours <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                            <th>Pre-Requisite <i class="fa-solid fa-sort" style="color: #ccc; font-size: 10px; margin-left: 5px;"></i></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>1</td><td>EL400</td><td>S-26-Technical and Business Writing-67</td><td>3</td><td></td></tr>
+                                        <tr><td>2</td><td>BA353</td><td>S-26-Entrepreneurship-68</td><td>2</td><td></td></tr>
+                                        <tr><td>3</td><td>SE497</td><td>S-26-Final Year Project-I-69</td><td>1</td><td></td></tr>
+                                        <tr><td>4</td><td>QT100</td><td>S-26-Quranic Studies-70</td><td>0</td><td></td></tr>
+                                        <tr><td>5</td><td>ST100</td><td>S-26-Sirat Ul Nabi-71</td><td>0</td><td></td></tr>
+                                        <tr><td>6</td><td>TU001</td><td>S-26-Advisory Class-72</td><td>0</td><td></td></tr>
+                                        <tr><td>7</td><td>SE353</td><td>S-26-Software Project Management-73</td><td>2</td><td>SE101</td></tr>
+                                        <tr><td>8</td><td>SE353L</td><td>S-26-Software Project Management Lab-74</td><td>1</td><td>SE101</td></tr>
+                                        <tr><td>9</td><td>SE322</td><td>S-26-Full Stack Programming-75</td><td>2</td><td></td></tr>
+                                        <tr><td>10</td><td>SE322L</td><td>S-26-Full Stack Programming Lab-76</td><td>1</td><td></td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; color: var(--text-gray);">
+                                <div>Showing 1 to 10 of 14 entries</div>
+                                <div style="display: flex; gap: 5px;">
+                                    <button style="padding: 5px 10px; border: 1px solid #ccc; background: #e9ecef; border-radius: 4px; cursor: pointer;">1</button>
+                                    <button style="padding: 5px 10px; border: 1px solid #ccc; background: white; border-radius: 4px; cursor: pointer;">2</button>
+                                    <button style="padding: 5px 10px; border: 1px solid #ccc; background: white; border-radius: 4px; cursor: pointer;">›</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <footer class="footer">
+                    <p>Copyright © 2002 - 2026 | All Rights Reserved | Developed by Web Administration - Automation Department <a href="#">Air University Multan Campus</a></p>
+                </footer>
+            </main>
+        </div>
+    </div>
+    
+    <!-- Go Top Button -->
+    <button class="go-top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- Highcharts -->
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <script src="https://code.highcharts.com/modules/accessibility.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
